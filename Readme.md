@@ -13,8 +13,8 @@ dengan target Nginx web server dan SSH, disimulasikan serangan dari Kali Linux.
 
 ## Yang Dipelajari
 
-1. Instalasi Wazuh (Manager, Indexer, Dashboard)
-2. Troubleshooting nyata: Wazuh Manager terhapus tidak sengaja, dipulihkan dari nol
+1. Konfigurasi IP Static ubuntu server
+2. Instalasi Wazuh ( Manager, Indexer, Dashboard)
 3. Konfigurasi log collection untuk Nginx
 4. Reconnaissance: ping sweep dan Nmap host discovery
 5. Deteksi web enumeration (Gobuster) via rule "Web server 400 error code"
