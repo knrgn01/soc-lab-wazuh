@@ -9,7 +9,7 @@ dengan target Nginx web server dan SSH, disimulasikan serangan dari Kali Linux.
 - **Kali Linux**: mesin penyerang (VM terpisah)
 - Jaringan: Host-only/NAT Network (terisolasi dari internet)
 
-![Arsitektur](screenshots/arsitektur-lab.png)
+![Arsitektur](screenshots/arsitektur-lab.svg)
 
 ## Yang Dipelajari
 
