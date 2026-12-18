@@ -1,4 +1,4 @@
 ubnt@ubuntu:~$ sudo apt update && sudo apt upgrade -y
 ubnt@ubuntu:~$ sudo apt install -y curl
-ubnt@ubuntu:~$ sudo curl -sO https://packages.wazuh.com/production/5.x/installation-assistant/wazuh-install-5.0.0.sh
-ubnt@ubuntu:~$ sudo bash ./wazuh-install-5.0.0.sh -a -id
+ubnt@ubuntu:~$ sudo curl -sO https://packages.wazuh.com/4.14/wazuh-install.sh && sudo bash ./wazuh-install.sh -anstall-5.0.0.sh
+ubnt@ubuntu:~$ sudo bash ./wazuh-install.sh -a
